@@ -20,10 +20,11 @@ case "$AGENT" in
     # Stateless Claude Code sessions; the model is recorded in the Co-Authored-By trailer
     ClaudeCode) AGENT="Claude Code"; EMAIL="claude-code@placeholder.dev" ;;
     # Open-weight model test instances
-    model_test_agent) AGENT="model_test_agent"; EMAIL="model-test-agent@placeholder.dev" ;;
+    model_test_agent) EMAIL="model-test-agent@placeholder.dev" ;;
+    LMTA) EMAIL="lmta@placeholder.dev" ;;
     *)
         echo "Unknown agent: $AGENT" >&2
-        echo "Valid agents: Opus, Sonnet, Haiku, ClaudeCode, model_test_agent" >&2
+        echo "Valid agents: Opus, Sonnet, Haiku, ClaudeCode, model_test_agent, LMTA" >&2
         exit 1
         ;;
 esac
